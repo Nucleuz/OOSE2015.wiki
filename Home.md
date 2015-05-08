@@ -18,4 +18,4 @@ Below is a UML class diagram that describes the structure of our game.
 
 ![UML Class Diagram](https://dl.dropboxusercontent.com/u/25974635/BreakoutGameClassDiagram.png)
 
-The
+You can get an explanation of each class by selecting them on the right sidebar.
