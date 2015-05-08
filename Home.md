@@ -22,4 +22,21 @@ Below is a UML class diagram that describes the structure of our game.
 # Classes
 Below is a brief explanation of each class.
 
+## Menu.java
+...
+
+## Dead.java
+...
+
+## Player.java
+...
+
+## Obstacle.hava
+...
+
+## Ball.java
+...
+
 ## BreakoutGame.java
+............
+
