@@ -15,4 +15,4 @@ The project was created using Slick2D, and it consists of 6 classes:
 * Dead
 
 Below is a UML class diagram that describes the structure of our game.
-
+![UML Class Diagram](https://dl.dropboxusercontent.com/u/25974635/BreakoutGameClassDiagram.png)
